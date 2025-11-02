@@ -1,95 +1,581 @@
 <!DOCTYPE HTML>
 <html lang="mn">
-<!--
-	Prologue by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Аагий | Тоглоомчин | QA Мэргэжилтэн</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="Аагийн хувийн портфолио - Мэргэжлийн тоглоомчин, QA шалгагч, математикч" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<style>
-			.lang-switch {
-				position: absolute;
-				top: 1em;
-				right: 1em;
-				z-index: 10001;
-			}
-			.lang-switch a {
-				display: inline-block;
-				padding: 0.5em 1em;
-				color: #fff;
-				text-decoration: none;
-				background: rgba(0,0,0,0.5);
-				border-radius: 0.35em;
-				margin-left: 0.5em;
-			}
-			.lang-switch a.active {
-				background: #8ebebc;
-			}
-			@media screen and (max-width: 736px) {
-				.lang-switch {
-					top: 0.5em;
-					right: 0.5em;
-				}
-			}
-		</style>
-	</head>
-	<body class="is-preload">
-		<!-- Language Switcher -->
-		<div class="lang-switch">
-			<a href="index-en.html">EN</a>
-			<a href="index.html" class="active">МN</a>
-		</div>
+<head>
+	<title>Нямринчин-2025 | Математикийн Олимпиад</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="Нямринчин-2025 Онлайн Математикийн Олимпиад - Оюуны хүч - Ирээдүйн баялаг" />
+	<link rel="stylesheet" href="assets/css/futuristic.css" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<!-- Animated Background -->
+	<div class="math-background">
+		<canvas id="mathCanvas"></canvas>
+		<div class="grid-overlay"></div>
+	</div>
 
-		<!-- Header -->
-		<div id="header">
-			<div class="top">
-				<!-- Logo -->
-				<div id="logo">
-					<span class="image avatar48"><img src="assets/images/avatar.jpg" alt="Аагийн зураг" /></span>
-					<h1 id="title">Аагий</h1>
-					<p>Тоглоомчин | QA Мэргэжилтэн</p>
-				</div>
-
-				<!-- Nav -->
-				<nav id="nav">
-					<ul>
-						<li><a href="#top" id="top-link"><span class="icon solid fa-home">Танилцуулга</span></a></li>
-						<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Бүтээлүүд</span></a></li>
-						<li><a href="#about" id="about-link"><span class="icon solid fa-user">Миний тухай</span></a></li>
-						<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Холбоо барих</span></a></li>
-					</ul>
-				</nav>
+	<!-- Navigation -->
+	<nav class="main-nav">
+		<div class="nav-container">
+			<div class="logo">
+				<span class="logo-number">Нямринчин</span>
+				<span class="logo-formula">2025</span>
+			</div>
+			<ul class="nav-links">
+				<li><a href="#home" data-section="home">Нүүр</a></li>
+				<li><a href="#about" data-section="about">Тухай</a></li>
+				<li><a href="#schedule" data-section="schedule">Хуваарь</a></li>
+				<li><a href="#prizes" data-section="prizes">Шагнал</a></li>
+				<li><a href="#registration" data-section="registration">Бүртгэл</a></li>
+				<li><a href="#faq" data-section="faq">FAQ</a></li>
+				<li><a href="#contact" data-section="contact">Холбоо</a></li>
+			</ul>
+			<div class="menu-toggle">
+				<span></span>
+				<span></span>
+				<span></span>
 			</div>
 		</div>
+	</nav>
 
-		<!-- Main -->
-		<div id="main">
-			<!-- Sections -->
-			<!-- Add your sections here -->
+	<!-- Main Content -->
+	<main>
+		<!-- Hero Section -->
+		<section id="home" class="hero-section">
+			<div class="hero-content">
+				<div class="hero-text">
+					<h1 class="hero-title">
+						<span class="title-number">Нямринчин-2025</span>
+						<span class="title-subtitle">Математикийн Олимпиад</span>
+					</h1>
+					<p class="hero-description">
+						<span class="highlight-quote">"Оюуны хүч - Ирээдүйн баялаг"</span>
+						<br/><br/>
+						Улсын хэмжээний <span class="highlight">онлайн математикийн тэмцээн</span>. 
+						<span class="highlight">7-12-р ангийн сурагчид</span> оролцож, 
+						<span class="highlight">авьяасаа гайхуулах</span> боломжтой.
+					</p>
+					<div class="hero-info-grid">
+						<div class="info-item">
+							<span class="info-label">Огноо</span>
+							<span class="info-value">2025.11.15-16</span>
+						</div>
+						<div class="info-item">
+							<span class="info-label">Хэлбэр</span>
+							<span class="info-value">Онлайн</span>
+						</div>
+						<div class="info-item">
+							<span class="info-label">Зорилтот</span>
+							<span class="info-value">7-12-р анги</span>
+						</div>
+					</div>
+					<div class="hero-cta">
+						<button class="cta-button primary" data-target="registration">
+							<span>Бүртгүүлэх</span>
+							<span class="button-particles"></span>
+						</button>
+						<button class="cta-button secondary" data-target="about">
+							<span>Дэлгэрэнгүй</span>
+						</button>
+					</div>
+				</div>
+				<div class="hero-visual">
+					<div class="mathematical-visualization" id="fractalVisual">
+						<!-- Fractal will be rendered here via JavaScript -->
+					</div>
+				</div>
+			</div>
+			<div class="scroll-indicator">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</section>
+
+		<!-- About Section -->
+		<section id="about" class="explore-section">
+			<div class="section-container">
+				<header class="section-header">
+					<h2 class="section-title">
+						<span class="title-text">Олимпиадын тухай</span>
+					</h2>
+					<p class="section-description">
+						Математикийн чиглэлээр авьяастай залуусыг илрүүлж, дэмжин хөгжүүлэх зорилготой онлайн тэмцээн
+					</p>
+				</header>
+				
+				<div class="goals-grid">
+					<div class="goal-card">
+						<div class="goal-icon">✅</div>
+						<h3>Авьяасыг илрүүлэх</h3>
+						<p>Математикийн чадвартай сурагчдыг олон нийтэд танилцуулах</p>
+					</div>
+					<div class="goal-card">
+						<div class="goal-icon">📈</div>
+						<h3>Мэдлэг дээшлүүлэх</h3>
+						<p>Бодит бодлого шийдвэрлэх чадварыг хөгжүүлэх</p>
+					</div>
+					<div class="goal-card">
+						<div class="goal-icon">⚖️</div>
+						<h3>Өрсөлдөх орчин</h3>
+						<p>Найрсаг, шударга өрсөлдөөний орчин бүрдүүлэх</p>
+					</div>
+					<div class="goal-card">
+						<div class="goal-icon">💻</div>
+						<h3>Цахим боловсрол</h3>
+						<p>Онлайн платформ дээр шалгалт өгөх туршлага олгох</p>
+					</div>
+					<div class="goal-card">
+						<div class="goal-icon">🌐</div>
+						<h3>Нэгдсэн орчин</h3>
+						<p>Улс орны өнцөг булан бүрээс оролцох боломж</p>
+					</div>
+				</div>
+
+				<div class="levels-section">
+					<h3 class="subsection-title">Олимпиадын түвшин</h3>
+					<div class="levels-grid">
+						<div class="level-card">
+							<h4>Анхдагч шат</h4>
+							<p class="level-grade">7-9-р анги</p>
+							<div class="level-details">
+								<div class="detail-item">
+									<span class="detail-label">Бодлогын тоо:</span>
+									<span class="detail-value">15 бодлого</span>
+								</div>
+								<div class="detail-item">
+									<span class="detail-label">Хугацаа:</span>
+									<span class="detail-value">3 цаг</span>
+								</div>
+								<div class="detail-item">
+									<span class="detail-label">Оноо:</span>
+									<span class="detail-value">100 оноо</span>
+								</div>
+							</div>
+						</div>
+						<div class="level-card">
+							<h4>Ахлах шат</h4>
+							<p class="level-grade">10-12-р анги</p>
+							<div class="level-details">
+								<div class="detail-item">
+									<span class="detail-label">Бодлогын тоо:</span>
+									<span class="detail-value">20 бодлого</span>
+								</div>
+								<div class="detail-item">
+									<span class="detail-label">Хугацаа:</span>
+									<span class="detail-value">4 цаг</span>
+								</div>
+								<div class="detail-item">
+									<span class="detail-label">Оноо:</span>
+									<span class="detail-value">120 оноо</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="topics-section">
+					<h3 class="subsection-title">Сэдвүүд</h3>
+					<div class="topics-grid">
+						<div class="topic-tag">Тоон онол</div>
+						<div class="topic-tag">Алгебр</div>
+						<div class="topic-tag">Геометр</div>
+						<div class="topic-tag">Комбинаторик</div>
+						<div class="topic-tag">Магадлал, статистик</div>
+						<div class="topic-tag">Бодит амьдралын математик</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Schedule Section -->
+		<section id="schedule" class="mathematics-section">
+			<div class="section-container">
+				<header class="section-header">
+					<h2 class="section-title">
+						<span class="title-text">Хуваарь ба үе шат</span>
+					</h2>
+				</header>
+				<div class="schedule-table-container">
+					<table class="schedule-table">
+						<thead>
+							<tr>
+								<th>Үе шат</th>
+								<th>Огноо</th>
+								<th>Агуулга</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td><strong>Сурталчилгаа эхлэх</strong></td>
+								<td>2025.10.20</td>
+								<td>Facebook, сургууль руу мэдээлэл хүргэх</td>
+							</tr>
+							<tr>
+								<td><strong>Бүртгэл нээх</strong></td>
+								<td>2025.10.25</td>
+								<td>Онлайн бүртгэлийн систем ажиллаж эхлэх</td>
+							</tr>
+							<tr>
+								<td><strong>Бүртгэл хаах</strong></td>
+								<td>2025.11.10</td>
+								<td>Эцсийн оролцогчдын жагсаалт</td>
+							</tr>
+							<tr>
+								<td><strong>Техник туршилт</strong></td>
+								<td>2025.11.12</td>
+								<td>Платформ танилцуулга, demo тест</td>
+							</tr>
+							<tr class="highlight-row">
+								<td><strong>Олимпиад (1-р өдөр)</strong></td>
+								<td>2025.11.15</td>
+								<td>Анхдагч, дунд шат (7-9-р анги)</td>
+							</tr>
+							<tr class="highlight-row">
+								<td><strong>Олимпиад (2-р өдөр)</strong></td>
+								<td>2025.11.16</td>
+								<td>Ахлах шат (10-12-р анги)</td>
+							</tr>
+							<tr>
+								<td><strong>Шалгалт, үнэлгээ</strong></td>
+								<td>2025.11.17-20</td>
+								<td>Засварлах, дүн гаргах</td>
+							</tr>
+							<tr>
+								<td><strong>Үр дүн зарлах</strong></td>
+								<td>2025.11.22</td>
+								<td>Албан ёсны үр дүн, шагнал гардуулалт</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</section>
+
+		<!-- Prizes Section -->
+		<section id="prizes" class="explore-section">
+			<div class="section-container">
+				<header class="section-header">
+					<h2 class="section-title">
+						<span class="title-text">Шагнал урамшуулал</span>
+					</h2>
+				</header>
+				<div class="prizes-grid">
+					<div class="prize-card gold">
+						<div class="prize-icon">🥇</div>
+						<h3>Алтан медаль</h3>
+						<div class="prize-count">3</div>
+						<div class="prize-description">
+							Мөнгөн шагнал + Гэрчилгээ + Тусгай бэлэг
+						</div>
+					</div>
+					<div class="prize-card silver">
+						<div class="prize-icon">🥈</div>
+						<h3>Мөнгөн медаль</h3>
+						<div class="prize-count">5</div>
+						<div class="prize-description">
+							Мөнгөн шагнал + Гэрчилгээ
+						</div>
+					</div>
+					<div class="prize-card bronze">
+						<div class="prize-icon">🥉</div>
+						<h3>Хүрэл медаль</h3>
+						<div class="prize-count">10</div>
+						<div class="prize-description">
+							Гэрчилгээ + Бэлэг
+						</div>
+					</div>
+					<div class="prize-card special">
+						<div class="prize-icon">📜</div>
+						<h3>Тусгай шагнал</h3>
+						<div class="prize-count">3</div>
+						<div class="prize-description">
+							Хамгийн бүтээлч шийдэл, хурдан бодогч
+						</div>
+					</div>
+				</div>
+				<div class="additional-prizes">
+					<h3 class="subsection-title">Нэмэлт урамшуулал</h3>
+					<div class="additional-prizes-grid">
+						<div class="additional-prize-item">
+							<span class="prize-emoji">🎁</span>
+							<span><strong>Багш нарт:</strong> Шилдэг бэлтгэгч багш нарт тусгай шагнал</span>
+						</div>
+						<div class="additional-prize-item">
+							<span class="prize-emoji">🏫</span>
+							<span><strong>Сургуульд:</strong> Хамгийн олон оролцогч илгээсэн сургуулийн шагнал</span>
+						</div>
+						<div class="additional-prize-item">
+							<span class="prize-emoji">💻</span>
+							<span><strong>Tech Prize:</strong> Платформ ашиглалтад шилдэг оролцогч</span>
+						</div>
+						<div class="additional-prize-item">
+							<span class="prize-emoji">📄</span>
+							<span><strong>Оролцооны гэрчилгээ:</strong> Бүх оролцогчид</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Registration Section -->
+		<section id="registration" class="mathematics-section">
+			<div class="section-container">
+				<header class="section-header">
+					<h2 class="section-title">
+						<span class="title-text">Бүртгүүлэх</span>
+					</h2>
+					<p class="section-description">
+						Математикийн олимпиадын соёлыг хөгжүүлж, авьяасаа гайхуулах боломж
+					</p>
+				</header>
+				
+				<div class="registration-content-grid">
+					<div class="registration-info">
+						<h3 class="subsection-title">Оролцоох төлбөр</h3>
+						<div class="pricing-table">
+							<div class="pricing-item">
+								<span class="pricing-label">Нэг оролцогч</span>
+								<span class="pricing-value">50,000 ₮</span>
+							</div>
+							<div class="pricing-item">
+								<span class="pricing-label">Багаар (3+ хүн)</span>
+								<span class="pricing-value">45,000 ₮/хүн</span>
+							</div>
+							<div class="pricing-item highlight">
+								<span class="pricing-label">Сургуулиас (10+ хүн)</span>
+								<span class="pricing-value">40,000 ₮/хүн</span>
+							</div>
+						</div>
+						
+						<h3 class="subsection-title" style="margin-top: 3rem;">Төлбөр төлөх</h3>
+						<div class="payment-methods">
+							<div class="payment-method">QPay</div>
+							<div class="payment-method">Монпей</div>
+							<div class="payment-method">Social Pay</div>
+							<div class="payment-method">Банкны шилжүүлэг</div>
+						</div>
+
+						<h3 class="subsection-title" style="margin-top: 3rem;">Техник платформ</h3>
+						<div class="platform-features">
+							<div class="platform-feature">✅ Бүртгэл: Оролцогчийн хувийн мэдээлэл</div>
+							<div class="platform-feature">✅ Шалгалтын систем: Онлайн асуулт, хариулт</div>
+							<div class="platform-feature">✅ Бодолт илгээх: Dropbox-аар файл дамжуулах</div>
+							<div class="platform-feature">✅ Хяналт: Webcam, screen monitoring</div>
+							<div class="platform-feature">✅ Дүн харах: Хувийн нэвтрэх хэсэг</div>
+							<div class="platform-feature">✅ Дэмжлэг: Техник асуудалд шуурхай хариулах</div>
+						</div>
+					</div>
+
+					<div class="registration-steps">
+						<h3 class="subsection-title">Бүртгүүлэх заавар</h3>
+						<div class="steps-container">
+							<div class="step-item">
+								<div class="step-number">1</div>
+								<div class="step-content">
+									<h4>Бүртгэл</h4>
+									<ul>
+										<li>Вэбсайт руу орох: <strong>www.nyamrinchin2025.mn</strong></li>
+										<li>"Бүртгүүлэх" товчийг дарах</li>
+										<li>Хувийн мэдээлэл оруулах</li>
+										<li>Нууц үг үүсгэх</li>
+									</ul>
+								</div>
+							</div>
+							<div class="step-item">
+								<div class="step-number">2</div>
+								<div class="step-content">
+									<h4>Баталгаажуулалт</h4>
+									<ul>
+										<li>И-мэйл эсвэл SMS-ээр код хүлээн авах</li>
+										<li>Кодыг оруулж баталгаажуулах</li>
+									</ul>
+								</div>
+							</div>
+							<div class="step-item">
+								<div class="step-number">3</div>
+								<div class="step-content">
+									<h4>Төлбөр төлөх</h4>
+									<ul>
+										<li>Төлбөрийн аргаа сонгох</li>
+										<li>Төлбөр төлөх</li>
+										<li>Баримт хадгалах</li>
+									</ul>
+								</div>
+							</div>
+							<div class="step-item">
+								<div class="step-number">4</div>
+								<div class="step-content">
+									<h4>Баталгаа</h4>
+									<ul>
+										<li>Бүртгэл баталгаажсан и-мэйл хүлээн авах</li>
+										<li>Нэвтрэх нэр, нууц үг хадгалах</li>
+										<li>Хуваарьтай танилцах</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<a href="http://www.nyamrinchin2025.mn" target="_blank" class="cta-button primary" style="margin-top: 2rem;">
+							<span>Бүртгүүлэх</span>
+							<span class="button-particles"></span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- FAQ Section -->
+		<section id="faq" class="explore-section">
+			<div class="section-container">
+				<header class="section-header">
+					<h2 class="section-title">
+						<span class="title-text">Түгээмэл асуулт (FAQ)</span>
+					</h2>
+				</header>
+				<div class="faq-container">
+					<div class="faq-item">
+						<div class="faq-question">
+							<span class="faq-icon">❓</span>
+							<h3>Интернет тасарвал яах вэ?</h3>
+						</div>
+						<div class="faq-answer">
+							<p>Платформ автоматаар хадгалдаг. Дахин холбогдоход үргэлжлүүлэх боломжтой. Техникийн асуудал гарвал дэмжлэгийн багтай шууд холбогдоно.</p>
+						</div>
+					</div>
+					<div class="faq-item">
+						<div class="faq-question">
+							<span class="faq-icon">❓</span>
+							<h3>Тооны машин, хэрэгсэл ашиглаж болох уу?</h3>
+						</div>
+						<div class="faq-answer">
+							<p>Энгийн тооны машин болно. Харин интернет хайлт, программ ашиглах хориотой.</p>
+						</div>
+					</div>
+					<div class="faq-item">
+						<div class="faq-question">
+							<span class="faq-icon">❓</span>
+							<h3>Бодолтоо хэрхэн илгээх вэ?</h3>
+						</div>
+						<div class="faq-answer">
+							<p>Цаасан дээр бодоод зургаа авч эсвэл PDF-ээр хадгалаад Dropbox руу upload хийнэ. Системд дэлгэрэнгүй заавар байна.</p>
+						</div>
+					</div>
+					<div class="faq-item">
+						<div class="faq-question">
+							<span class="faq-icon">❓</span>
+							<h3>Үр дүнг хэзээ мэдэх вэ?</h3>
+						</div>
+						<div class="faq-answer">
+							<p>Шалгалт дууссаны дараа 5 хоногт үр дүн гарна. И-мэйл болон сайт дээр харагдана.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact Section -->
+		<section id="contact" class="contact-section">
+			<div class="section-container">
+				<header class="section-header">
+					<h2 class="section-title">
+						<span class="title-text">Холбоо барих</span>
+					</h2>
+					<p class="section-description">
+						Асуулт, санал хүсэлтээ илгээнэ үү
+					</p>
+				</header>
+				<div class="contact-grid">
+					<div class="contact-info">
+						<div class="contact-item">
+							<div class="contact-icon">📧</div>
+							<div class="contact-details">
+								<h4>И-мэйл</h4>
+								<a href="mailto:info@nyamrinchin2025.mn">info@nyamrinchin2025.mn</a>
+							</div>
+						</div>
+						<div class="contact-item">
+							<div class="contact-icon">📱</div>
+							<div class="contact-details">
+								<h4>Утас</h4>
+								<a href="tel:+97699999999">+976 9999 9999</a>
+							</div>
+						</div>
+						<div class="contact-item">
+							<div class="contact-icon">🌐</div>
+							<div class="contact-details">
+								<h4>Вэбсайт</h4>
+								<a href="http://www.nyamrinchin2025.mn" target="_blank">www.nyamrinchin2025.mn</a>
+							</div>
+						</div>
+						<div class="contact-item">
+							<div class="contact-icon">📘</div>
+							<div class="contact-details">
+								<h4>Facebook</h4>
+								<a href="http://facebook.com/nyamrinchin2025" target="_blank">facebook.com/nyamrinchin2025</a>
+							</div>
+						</div>
+						<div class="contact-item">
+							<div class="contact-icon">⏰</div>
+							<div class="contact-details">
+								<h4>Ажлын цаг</h4>
+								<p>Даваа - Баасан: 09:00 - 18:00<br/>Бямба: 10:00 - 14:00</p>
+							</div>
+						</div>
+					</div>
+					<div class="contact-form-container">
+						<form class="contact-form" id="contactForm">
+							<div class="form-group">
+								<label for="name">Нэр</label>
+								<input type="text" id="name" name="name" required />
+							</div>
+							<div class="form-group">
+								<label for="email">И-мэйл</label>
+								<input type="email" id="email" name="email" required />
+							</div>
+							<div class="form-group">
+								<label for="phone">Утас</label>
+								<input type="tel" id="phone" name="phone" />
+							</div>
+							<div class="form-group">
+								<label for="message">Мессеж</label>
+								<textarea id="message" name="message" rows="5" required></textarea>
+							</div>
+							<button type="submit" class="cta-button primary">
+								<span>Илгээх</span>
+								<span class="button-particles"></span>
+							</button>
+						</form>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<footer class="main-footer">
+		<div class="footer-content">
+			<div class="footer-logo">Нямринчин-2025</div>
+			<p class="footer-text">Оюуны хүч - Ирээдүйн баялаг</p>
+			<div class="footer-info">
+				<p><strong>Ерөнхий зохион байгуулагч:</strong> Jamba Batgerel</p>
+				<p>Математикийн гайхамшигт аялалд тавтай морилно уу! 🚀📐✨</p>
+			</div>
+			<div class="footer-links">
+				<a href="https://spectacled-risk-610.notion.site/XXIV-29f7d71daa4480d0b7e8f5097e856b02" target="_blank" rel="noopener noreferrer">Notion</a>
+				<a href="http://www.nyamrinchin2025.mn" target="_blank" rel="noopener noreferrer">Вэбсайт</a>
+				<a href="http://facebook.com/nyamrinchin2025" target="_blank" rel="noopener noreferrer">Facebook</a>
+			</div>
+			<div class="footer-copyright">
+				<p>&copy; 2025 Нямринчин-2025. Бүх эрх хуулиар хамгаалагдсан.</p>
+			</div>
 		</div>
+	</footer>
 
-		<!-- Footer -->
-		<div id="footer">
-			<ul class="copyright">
-				<li>&copy; Бүх эрх хуулиар хамгаалагдсан</li>
-				<li>Загвар: <a href="http://html5up.net">HTML5 UP</a></li>
-			</ul>
-		</div>
-
-		<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-
-	</body>
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/futuristic.js"></script>
+</body>
 </html>
